@@ -2,7 +2,7 @@
 
 一个关于葡萄价格与市场供需关系可视化的静态网站，由原来的 Flask 项目（`app.py` + `templates/` + `static/`）转换为纯静态页面，可直接托管在 GitHub Pages 上。
 
-在线地址：<https://nesay-yasen.github.io/pt/>
+在线地址：<https://ys7023.github.io/pt/>
 
 ## 页面一览
 
